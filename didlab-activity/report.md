@@ -1,8 +1,9 @@
 ### Part A
-- Contract address: 0x5fbdb2315678afecb367f032d93f642f64180aa3
+- Contract address: ```0x5fbdb2315678afecb367f032d93f642f64180aa3```
 - (I could not retrieve the rest of the information. I was running this locally using npx hardhat node)
 
 ### Part B
+```
 === 0x03821f07e70c29a0b251720e60cbe826b313d0695a197e2a1fff6f0850a2fa4a ===
 Status: Success
 Block: 2n
@@ -62,23 +63,27 @@ Event: Approval {
   spender: '0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266',
   value: 25000000000000000000n
 }
-
+```
 ### Part C
-- Which landed first? : the first transaction
-- Which had higher effective gas price and priority tip? : the second transaction
-- Brief EIP-1559 explanation : EIP-1559 is a algorithm for controlling the transaction within the network. Base fee is set automatically according to the current demand, and the tip (aka priority fee) is a cost paid to get higher priority for the transaction validation.
+- Which landed first?
+  - the first transaction
+- Which had higher effective gas price and priority tip?
+  - the second transaction
+- Brief EIP-1559 explanation.
+  - EIP-1559 is a algorithm for controlling the transaction within the network. Base fee is set automatically according to the current demand, and the tip (aka priority fee) is a cost paid to get higher priority for the transaction validation.
 
 ### Part D
-- (for transaction 1) Raw value = 100000000000000000000
-- Human value = 100000000000000000000 / 10^18 = 100
+- For transaction 1
+  - Raw value = 100000000000000000000
+  - Human value = 100000000000000000000 / 10^18 = 100
 
 ### Screenshots
 - Deploy
-![alt text](image.png)
+- ![alt text](image.png)
 
 - Interact
-![alt text](image-1.png)
+- ![alt text](image-1.png)
 
 - Analyze
-![alt text](image-2.png)
-![alt text](image-3.png)
+- ![alt text](image-2.png)
+- ![alt text](image-3.png)
