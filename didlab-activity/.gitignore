@@ -1,10 +1,5 @@
 # Node modules
 /node_modules
-.env
-artifacts/
-chache/
-coverage/
-
 
 # Compilation output
 /dist
@@ -23,3 +18,9 @@ coverage/
 
 # Hardhat coverage reports
 /coverage
+
+node_modules/
+.env
+artifacts/
+cache/
+coverage/
